@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SaringDana — Scam Shield for Mobile Money</title>
+<meta name="description" content="Offline, explainable scam-shield agent for mobile-money messages. No account, no API, no data leaves your device.">
+<style>
+:root{--bg:#07110d;--panel:#0d1d16;--panel2:#12271d;--line:#234033;--txt:#eef7f0;--mut:#a7bcae;--lime:#c6f542;--amber:#ffb224;--red:#ff5a5a;--cyan:#57e6c9}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,#1d4d33 0,transparent 60%),var(--bg);color:var(--txt)}
+a{color:var(--lime)}header{max-width:1180px;margin:auto;padding:26px 22px 8px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.logo{font-weight:900;font-size:26px;letter-spacing:-.5px}.logo span{color:var(--lime)}.pill{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--mut);font-size:13px}
+.hero{max-width:1180px;margin:auto;padding:34px 22px 22px}.hero h1{font-size:clamp(38px,6vw,72px);line-height:.98;margin:0 0 16px;letter-spacing:-2px}.hero h1 em{color:var(--lime);font-style:normal}
+.hero p{max-width:760px;color:var(--mut);font-size:18px;line-height:1.55}.badges{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.badge{background:#10241a;border:1px solid var(--line);padding:8px 12px;border-radius:999px;font-size:13px}
+.grid{max-width:1180px;margin:auto;padding:12px 22px 30px;display:grid;grid-template-columns:1.15fr .85fr;gap:18px}@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 18px 50px #0006}
+h2{margin:0 0 8px;font-size:24px}h3{margin:20px 0 8px}.sub{color:var(--mut);line-height:1.5;margin:0 0 14px}
+textarea,input,select{width:100%;background:#08140f;color:var(--txt);border:1px solid var(--line);border-radius:14px;padding:13px;font:inherit}textarea{min-height:150px;resize:vertical;line-height:1.5}
+label{display:block;font-size:13px;color:var(--mut);margin:13px 0 6px}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.row{grid-template-columns:1fr}}
+button{cursor:pointer;border:0;border-radius:13px;padding:12px 16px;font:inherit;font-weight:800}.primary{background:var(--lime);color:#102006;width:100%;margin-top:16px;font-size:16px}
+.ghost{background:#0a1a12;color:var(--txt);border:1px solid var(--line)}.samples{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.samples button{font-size:13px;padding:8px 11px}
+.scorewrap{display:flex;align-items:center;gap:18px}.ring{width:118px;height:118px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;background:conic-gradient(var(--lime) 0deg,#21382c 0deg)}
+.ring div{width:92px;height:92px;border-radius:50%;background:#0b1b13;display:grid;place-items:center;text-align:center}.ring b{font-size:30px}.ring small{color:var(--mut)}
+.verdict{font-size:22px;font-weight:900}.muted{color:var(--mut);line-height:1.55}.signal{border-left:4px solid var(--amber);background:#0a1a12;border-radius:10px;padding:11px 13px;margin:9px 0}.signal b{display:block}.signal span{color:var(--mut);font-size:14px;line-height:1.45}
+ul{padding-left:20px;color:var(--mut);line-height:1.65}.check{display:flex;gap:10px;align-items:flex-start;background:#0a1a12;border:1px solid var(--line);border-radius:12px;padding:11px;margin:8px 0;color:var(--txt)}
+.check input{width:auto;margin-top:3px}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.actions button{flex:1}.hidden{display:none}
+footer{max-width:1180px;margin:auto;padding:8px 22px 42px;color:var(--mut);line-height:1.6;font-size:14px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:1180px;margin:auto;padding:0 22px 26px}@media(max-width:800px){.steps{grid-template-columns:1fr}}
+.step{border:1px solid var(--line);border-radius:18px;padding:18px;background:#0b1b13}.step b{color:var(--lime);font-size:13px;letter-spacing:.12em}.step p{color:var(--mut);line-height:1.55}
+</style></head><body>
+<header><div class="logo">Saring<span>Dana</span> 🛡️</div><div class="pill">100% offline · no sign-up · zero cost</div></header>
+<section class="hero"><h1>Pause. Scan.<br><em>Don’t get scammed.</em></h1>
+<p>SaringDana is an explainable scam-shield agent for mobile-money, bank and e-wallet messages. Paste a suspicious SMS or WhatsApp message — it scores the risk, shows exactly why, and tells you the safest next step. Nothing leaves your device.</p>
+<div class="badges"><span class="badge">🇳🇬 Built for mobile money</span><span class="badge">🇮🇩 Siap untuk e-wallet Indonesia</span><span class="badge">🔒 Privacy-first</span><span class="badge">📴 Works offline</span></div></section>
+<section class="steps"><div class="step"><b>01 · PASTE</b><p>Drop in the message, sender and channel. Try a sample if you just want the demo.</p></div><div class="step"><b>02 · UNDERSTAND</b><p>The agent checks 14 scam signals — OTP requests, fake prizes, look-alike links, pressure tactics and more.</p></div><div class="step"><b>03 · ACT SAFELY</b><p>Get a verdict, a pre-transfer checklist, a safe reply and a ready-to-send report for your provider.</p></div></section>
+<main class="grid">
+<section class="card"><h2>Scan a suspicious message</h2><p class="sub">Demo samples:</p>
+<div class="samples"><button class="ghost" onclick="sample(0)">🎁 Fake prize</button><button class="ghost" onclick="sample(1)">🔑 OTP request</button><button class="ghost" onclick="sample(2)">🏦 Account blocked</button><button class="ghost" onclick="sample(3)">✅ Legit receipt</button></div>
+<label for="msg">Message</label><textarea id="msg" placeholder="Paste the suspicious message here…"></textarea>
+<div class="row"><div><label for="sender">Sender name / number</label><input id="sender" placeholder="e.g. +234 801 234 5678"></div>
+<div><label for="channel">Channel</label><select id="channel"><option>WhatsApp</option><option>SMS</option><option>Telegram</option><option>Email</option><option>Phone call note</option><option>Other</option></select></div></div>
+<button class="primary" onclick="analyze()">🛡️ Scan with SaringDana agent</button>
+<h3>Pre-transfer guard</h3><p class="sub">Before you send money, tick what is true:</p>
+<label class="check"><input type="checkbox" class="guard" value="25"> The recipient is new or I have never paid them before</label>
+<label class="check"><input type="checkbox" class="guard" value="25"> Someone is rushing me to pay right now</label>
+<label class="check"><input type="checkbox" class="guard" value="20"> The name on the account does not match who I expect</label>
+<label class="check"><input type="checkbox" class="guard" value="30"> I was asked for an OTP, PIN, password or card number</label>
+<div class="row"><div><label for="amount">Amount</label><input id="amount" type="number" min="0" placeholder="50000"></div><div><label>&nbsp;</label><button class="ghost" style="width:100%" onclick="guard()">Check transfer risk</button></div></div>
+<p id="guardOut" class="muted"></p></section>
+<section class="card" id="result"><h2>Agent verdict</h2><p class="sub">Your explainable result will appear here.</p>
+<div class="scorewrap"><div class="ring" id="ring"><div><span><b id="score">–</b><br><small>/ 100 risk</small></span></div></div>
+<div><div class="verdict" id="verdict">Waiting for a message</div><p class="muted" id="summary">SaringDana never uploads your message. Analysis runs locally with transparent rules you can audit in the public repo.</p></div></div>
+<div id="signals"></div><div id="advice"></div>
+<div class="actions hidden" id="resultActions"><button class="ghost" onclick="copyReply()">Copy safe reply</button><button class="ghost" onclick="downloadReport()">Download report</button></div>
+<h3>Recent scans on this device</h3><ul id="history"><li>No scans yet.</li></ul></section>
+</main>
+<footer>SaringDana is a safety aid, not a bank. If money already left your account, contact your provider immediately through its official app/number and ask for a freeze or reversal. Never share an OTP, PIN or password — no legitimate provider needs it.<br>Built solo by Ilham Hamdani (Pemalang, Indonesia) for Zura Hack: Beta Edition · Open source · <a href="https://github.com/Ilhamzjr/saringdana">github.com/Ilhamzjr/saringdana</a></footer>
+<script>
+const SAMPLES=[
+{msg:"CONGRATULATIONS! You won N500,000 in our promo. Claim now before it expires today. Pay N2,500 activation fee and send your OTP to confirm: bit.ly/claim-prize-now",sender:"+234 901 555 0199",channel:"WhatsApp"},
+{msg:"Dear customer, unusual login detected. To secure your wallet, reply with the 6-digit OTP code we sent you immediately or your account will be closed.",sender:"OPay-Secure",channel:"SMS"},
+{msg:"URGENT: Your bank account has been blocked due to BVN issue. Verify now at secure-bank-verify.xyz/login and enter your PIN to avoid permanent suspension.",sender:"+234 701 555 0142",channel:"SMS"},
+{msg:"Receipt: You sent N2,000 to A. Bello. Fee N10. New balance N18,420. Ref 88412093. Thank you for using our service.",sender:"MyBank",channel:"SMS"}];
+const RULES=[
+{re:/\b(otp|one[- ]time (code|password)|verification code|kode otp)\b/i,w:30,t:"Asks for an OTP / verification code",d:"A real provider never needs your OTP. Sharing it hands over your account."},
+{re:/\b(pin|password|kata sandi|cvv|card number)\b/i,w:28,t:"Asks for PIN, password or card data",d:"Credentials must never be typed into a chat or a link from a message."},
+{re:/\b(won|winner|prize|congratulations|giveaway|hadiah|menang|promo)\b/i,w:18,t:"Prize / giveaway bait",d:"Unexpected winnings are the classic hook for advance-fee scams."},
+{re:/\b(activation fee|processing fee|pay .*fee|biaya aktivasi|transfer dulu)\b/i,w:22,t:"Pay a fee to receive money",d:"Legitimate prizes and refunds never require an upfront fee."},
+{re:/\b(urgent|immediately|right now|expires today|segera|sekarang juga|hari ini juga)\b/i,w:14,t:"Artificial urgency",d:"Pressure stops you checking. Scammers manufacture deadlines."},
+{re:/\b(blocked|suspended|closed|deactivated|diblokir|ditutup|bvn|nik)\b/i,w:16,t:"Account-block threat",d:"Fear of losing access pushes people to click first and think later."},
+{re:/(bit\.ly|tinyurl|t\.co\/|goo\.gl|rb\.gy|shorturl)/i,w:18,t:"Shortened link hides the destination",d:"You cannot see where a shortened link really goes."},
+{re:/https?:\/\/[^\s]*\.(xyz|top|click|live|online|site|icu)\b/i,w:18,t:"Suspicious link domain",d:"Banks and wallets use their official domains, not look-alike ones."},
+{re:/\b(verify|verification|confirm your|update your|verifikasi|konfirmasi data)\b/i,w:10,t:"Verification request",d:"Verify only inside the official app you opened yourself."},
+{re:/\b(click|tap here|open this link|klik|buka tautan)\b/i,w:8,t:"Pushes you to click",d:"A link in an unsolicited message is the delivery vehicle for phishing."},
+{re:/\b(secret|don'?t tell|keep this|rahasia|jangan bilang)\b/i,w:14,t:"Secrecy request",d:"Isolating you from advice is a manipulation tactic."},
+{re:/\b(investment|double your|guaranteed profit|roi|investasi|untung pasti)\b/i,w:18,t:"Guaranteed-return promise",d:"No real investment guarantees fast, risk-free profit."},
+{re:/\b(wrong transfer|sent by mistake|salah transfer|refund me|kembalikan dana)\b/i,w:16,t:"Wrong-transfer refund trick",d:"Fake credit alerts are used to make you refund money you never received."},
+{re:/[!]{2,}|[A-Z]{12,}/,w:6,t:"Shouting / excessive punctuation",d:"Official alerts are calm and formatted consistently."}];
+let last=null;
+function sample(i){const s=SAMPLES[i];msgEl.value=s.msg;senderEl.value=s.sender;channelEl.value=s.channel;analyze()}
+const msgEl=document.getElementById('msg'),senderEl=document.getElementById('sender'),channelEl=document.getElementById('channel');
+function analyze(){
+ const text=msgEl.value.trim();if(!text){alert('Paste a message first, or tap a demo sample.');return}
+ let score=0;const hits=[];
+ for(const r of RULES){if(r.re.test(text)){score+=r.w;hits.push(r)}}
+ const sender=senderEl.value.trim();
+ if(/^\+?\d[\d\s-]{7,}$/.test(sender)&&/bank|pay|wallet|secure|support/i.test(text)){score+=12;hits.push({w:12,t:'Personal number impersonating a provider',d:'Providers message from registered sender IDs, not ordinary mobile numbers.'})}
+ if(/https?:\/\//i.test(text)&&hits.length>=2){score+=8;hits.push({w:8,t:'Link plus pressure signals',d:'A link combined with urgency or threats is a strong phishing pattern.'})}
+ score=Math.min(100,score);
+ const level=score>=60?['🚨 HIGH RISK — do not engage','var(--red)']:score>=35?['⚠️ SUSPICIOUS — verify independently','var(--amber)']:score>=15?['🟡 LOW–MEDIUM — stay careful','var(--amber)']:['✅ NO STRONG SCAM SIGNALS','var(--lime)'];
+ document.getElementById('score').textContent=score;
+ document.getElementById('ring').style.background='conic-gradient('+level[1]+' '+(score*3.6)+'deg,#21382c 0deg)';
+ document.getElementById('verdict').textContent=level[0];
+ document.getElementById('summary').textContent=hits.length?('The agent found '+hits.length+' signal(s). Each one is explained below — no black box.'):'No known scam pattern matched. Still confirm unexpected money requests through a channel you trust.';
+ document.getElementById('signals').innerHTML=hits.length?'<h3>Why — signal by signal</h3>'+hits.map(h=>'<div class="signal"><b>'+h.t+' · +'+h.w+'</b><span>'+h.d+'</span></div>').join(''):'';
+ const steps=score>=35?['Do not click any link and do not reply with codes or personal data.','Open your provider app yourself, or call the number on your card / official website.','Screenshot the message and report the sender in the app where it arrived.','Warn family members — the same script is usually sent to many people.']:['Confirm the sender inside the official app before acting.','Never share OTP, PIN or password with anyone.','For unexpected requests, call the person on a number you already trust.'];
+ document.getElementById('advice').innerHTML='<h3>Safest next steps</h3><ul>'+steps.map(s=>'<li>'+s+'</li>').join('')+'</ul>';
+ document.getElementById('resultActions').classList.remove('hidden');
+ last={text,sender,channel:channelEl.value,score,verdict:level[0],hits:hits.map(h=>h.t),at:new Date().toISOString()};
+ const hist=JSON.parse(localStorage.getItem('saringdana')||'[]');hist.unshift({score,verdict:level[0],at:last.at});localStorage.setItem('saringdana',JSON.stringify(hist.slice(0,6)));renderHistory();
+ document.getElementById('result').scrollIntoView({behavior:'smooth',block:'start'});}
+function renderHistory(){const hist=JSON.parse(localStorage.getItem('saringdana')||'[]');document.getElementById('history').innerHTML=hist.length?hist.map(h=>'<li><b>'+h.score+'/100</b> — '+h.verdict+' <span class="muted">('+new Date(h.at).toLocaleString()+')</span></li>').join(''):'<li>No scans yet.</li>'}
+function guard(){let s=0;document.querySelectorAll('.guard:checked').forEach(c=>s+=+c.value);const amt=+document.getElementById('amount').value||0;if(amt>=100000)s+=10;s=Math.min(100,s);
+ document.getElementById('guardOut').innerHTML='<b>Transfer risk: '+s+'/100.</b> '+(s>=50?'⛔ Stop. Call the recipient on a trusted number and wait 10 minutes before deciding.':s>=25?'⚠️ Slow down: re-check the account name and confirm outside this chat.':'✅ No major guard flags. Still verify the account name before confirming.')}
+function copyReply(){const t='Hello, I will verify this directly through the official app. I do not share OTP, PIN or password with anyone. Please do not contact me about this again.';navigator.clipboard&&navigator.clipboard.writeText(t);alert('Safe reply copied.')}
+function downloadReport(){if(!last)return;const body=['SARINGDANA SCAM REPORT','Date: '+last.at,'Channel: '+last.channel,'Sender: '+(last.sender||'-'),'Risk score: '+last.score+'/100','Verdict: '+last.verdict,'','Signals:'].concat(last.hits.map(h=>'- '+h)).concat(['','Message:','"'+last.text+'"','','Generated offline by SaringDana — github.com/Ilhamzjr/saringdana']).join('\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/plain'}));a.download='saringdana-report.txt';a.click()}
+renderHistory();
+</script></body></html>
